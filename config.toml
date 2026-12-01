@@ -50,7 +50,7 @@ defaultContentLanguageInSubdir = false
 [params]
   copyright = "The Choco-solver Authors"
   privacy_policy = "https://policies.google.com/privacy"
-  choco_version = "6.0.0"
+  choco_version = "6.0.3"
   version_menu = "Releases"
 
   # Repository configuration
